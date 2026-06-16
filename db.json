@@ -1,0 +1,20 @@
+{
+  "notas": [
+    {
+      "id": "1",
+      "text": "Hola Mundo",
+      "completed": true
+    },
+    {
+      "id": "2",
+      "text": "Nota Nueva",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "text": "Pruebas 10",
+      "completed": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
